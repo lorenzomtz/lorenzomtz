@@ -6,8 +6,7 @@
 - 😄 Pronouns: He/Him/His
 - ⚡ Fun fact: I love fitness, sports, photography, and gaming!
 
-![Stats](./profile/stats.svg)
-
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=lorenzomtz&layout=compact&include_all_commits=true&theme=gruvbox)
 ![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=lorenzomtz&layout=compact&hide_title=true&langs_count=4&theme=gruvbox)
 
 ![Profile View Counter](https://komarev.com/ghpvc/?username=lorenzomtz)
